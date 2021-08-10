@@ -4,7 +4,7 @@ Preprocessing:
 * preproc_hmr
 * prep_nirsfiles_mcp
 * extract_Homer_file
-* build_MCP
+* [build_MCP](https://github.com/TeamMCPA/Consortium-Analyses/wiki/build_MCP)
 * Homer2_to_mcp
 
 

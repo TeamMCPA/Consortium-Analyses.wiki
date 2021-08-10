@@ -3,8 +3,17 @@ following Zinszer, Bayet, Emberson, Raizada, & Aslin's (2018, Neurophotonics)
 method for all-possible-pairwise-comparisons and Zinszer, Anderson, Kang,
 Wheatley, & Raizada's (2016, JoCN) approach for n-way comparison
 
-opts: a struct that contains options for the classifier.
 
+Input:
+opts: a struct that contains options for the classifier.
+model_data:
+model_labels:
+test_data:
+test_labels:
+
+
+
+Inside of the opts struct, the following parameters can be set:
 opts.comparison_type determines how the features will be abstracted:
    'comparison_type' if 'correlation', will use correlation-based similarity
    space (larger values more similar). opts.metric can be set to 

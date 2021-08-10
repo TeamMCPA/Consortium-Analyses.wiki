@@ -46,7 +46,7 @@ Examples:
 
 `repmat({'shimadzu139'},length(subjects),1),...      % probe IDs`
 
-`'s');                                               % field for stims'
+`'s');                                               % field for stims`
 
 
 

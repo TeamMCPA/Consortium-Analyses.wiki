@@ -13,4 +13,4 @@ participant's session
 
 **Output** 
 
-a matrix of size: C x B where C = number of channels and B = number of brain regions. If co-registering to the one nearest ROI, the matrix elements will be 0’s or 1’s, with 1’s indicating which ROI the channel was assigned to. If co-registering portionally to ROI’s, elements will indicate what percent of the percent of channels are located in each ROI. 
+a matrix of size: C x B where C = number of channels and F = number of features (brain regions). If co-registering to the one nearest ROI, the matrix elements will be 0’s or 1’s, with 1’s indicating which ROI the channel was assigned to. If co-registering portionally to ROI’s, elements will indicate what percent of the percent of channels are located in each ROI. 

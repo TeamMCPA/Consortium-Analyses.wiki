@@ -15,4 +15,5 @@ mapping_function: function used to map channels into ROIs or voxels
 
 
 **output**
+
 an MCP struct for a single participant containing a new field in mcp_struct.Experiment.Runs called 'Transformation_Matrix'

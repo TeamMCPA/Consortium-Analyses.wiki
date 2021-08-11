@@ -27,7 +27,7 @@ end
 
 _Coregistering to Voxels_
 
-Coregistration to voxels requires Nifti code, which can be downloaded [here](https://nifti.nimh.nih.gov/). To coregister to ROIS, use the function: mapChanneltoVoxel
+Coregistration to voxels requires Nifti code, which can be downloaded [here](https://nifti.nimh.nih.gov/). To coregister to voxels, use the function: mapChanneltoVoxel
 
 ```
 nii = load_nii('avg152T1_LR_nifti.nii');

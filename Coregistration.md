@@ -8,25 +8,43 @@ The transformation matrix is made using the function create_transformation_matri
 
 _Co-registering to ROIs_
 
-To co-register to ROIS, use the function: mapChanneltoROI
+To co-register to ROIs, use the function: mapChanneltoROI
 
 ```
 convert_to_ROI = true; % this should be set to true if running co-registration. If you would like to overwrite the co-registration and convert back to channel space, set this flag to false and re-run create_transformation_matrix
 for subj_idx = 1:N
     for session_idx = 1:length(MCP_data(subj_idx).Experiment.Runs)
+
         pathname_to_channel_locations = ['define your path up to the folder the channel locations are in'];
         name_of_file_containing_channels = 'POS.mat';
         proportional_assignment = false; % if false: assigns channels to the 1 nearest ROI, if true: proportionally assigns channels to ROIs
+        
         MCP_data(subj_idx) = create_transformation_matrix(MCP_data(subj_idx), convert_to_ROI, pathname_to_channel_locations, name_of_file_containing_channels, brain_atlas, areas_to_coregister_to, session_idx, proportional_assignment, @mapChanneltoROI);
     end
 end
 ```
 
 
-_Co-registering to Voxels_
+_Coregistering to Voxels_
 
-To co-register to ROIS, use the function: mapChanneltoVoxel
+Coregistration to voxels requires Nifti code, which can be downloaded [here](https://nifti.nimh.nih.gov/). To coregister to ROIS, use the function: mapChanneltoVoxel
 
+```
+nii = load_nii('avg152T1_LR_nifti.nii');
+convert_to_ROI = true;
+for subj_idx = 1:N
+    for session_idx = 1:length(MCP_data(subj_idx).Experiment.Runs)
+
+        pathname_to_channel_locations = ['path to folder containing channel locations'];
+        proportional_assignment = false;
+        name_of_file_containing_channels = 'POS.mat';
+
+        MCP_data(subj_idx) = create_transformation_matrix(MCP_data(subj_idx), convert_to_ROI, pathname_to_channel_locations, name_of_file_containing_channels, nii, [], session_idx,proportional_assignment,@mapChanneltoVoxelprop);
+
+       
+    end
+end
+```
 
 
 **Links to each functions' documentation**

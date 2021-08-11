@@ -1,5 +1,5 @@
 **Introduction**
-This toolbox provides two options for co-registration: users can choose to co-register channels to regions of interest in the brain, or they can co-register channels to voxels. In both cases, co-registration is done by creating a transformation matrix of size C x F, where C represents the number of channels and F represents the number of features the user is co-registering to (features would be regions of interest or voxels).
+This toolbox provides two options for co-registration: users can choose to coregister channels to regions of interest in the brain, or they can coregister channels to voxels. In both cases, co-registration is done by creating a transformation matrix of size C x F, where C represents the number of channels and F represents the number of features the user is coregistering to (features would be regions of interest or voxels).
 
 The transformation matrix is made using the function create_transformation_matrix. This transformation matrix is then used to convert channels into features when extracting trials from the hemoglobin data (see MCP_get_subject_events). If no transformation matrix is created by the user, the cross validation functions will automatically create an identity matrix instead (see parse_inputs). 
 

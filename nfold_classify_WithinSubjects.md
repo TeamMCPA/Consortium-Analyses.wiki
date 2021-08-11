@@ -14,6 +14,8 @@ object).
 
 The only required input is an MCP data structure. However, this function has a wide range of customizable parameters, including:
 
+_general parameters_
+
 * MCP_struct: either an MCP-formatted struct or the path to a Matlab file
 (.mat or .mcp) containing the MCP_struct.
 * incl_channels: channels to include in the analysis. Default: all channels
@@ -49,6 +51,9 @@ in recommend_dimensions
 Default: 'Oxy'.
 * suppress_warnings: choose not to view warnings about how data is
 transformed (warnings only appear if relying on default values).
+
+_within subjects only parameters_
+
 * approach: 'loo' for leave one session out or 'kf' for k-fold. Default is 'loo'
 * randomized_or_notrand: randomize trials before splitting up data into sections for k-fold. Default: 'notrand' 
 * test_percent: for k-fold, what percent of data should be held out. Default: .2

@@ -1,5 +1,4 @@
-After selecting a subset of features, map their new indices to what features they correspond to
-Returns 
+After selecting a subset of features, map their new indices to what features they correspond to 
 
 **Input:**
 

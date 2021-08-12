@@ -8,4 +8,4 @@ Table of Contents:
 5. [Classifiers](https://github.com/TeamMCPA/Consortium-Analyses/wiki/Classifiers)
 6. [Model Diagnostics](https://github.com/TeamMCPA/Consortium-Analyses/wiki/Model-Diagnostics)
 
-
+Documentation to internal utility functions can be found by searching in the sidebar.

@@ -10,3 +10,6 @@ same metrics as for the held out subject's data
 * semantic_model_labels: labels for model used in comparison
 * conditions: all conditions in this sample (not just those used in classification)
 * input_struct: input into cross validation wrapper that was parsed out in parse_inputs
+
+**Output**
+a semantic model in (dis)similarity space and the models labels

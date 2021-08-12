@@ -5,7 +5,7 @@ approach treats channels as features and compares the correlation
 coefficients between classes in the training data (averaged across all
 examples) and instances in the test data.
 
-*Classification Options**
+**Classification Options**
 
 * Correlation statistic (pearson, spearman, or kendall) may be selected
 using opts.metric, e.g., opts.metric='pearson'. If using a correlation metric with a distance based comparison, you can set opts.metric to '1-spearman' or '1-pearson'. 

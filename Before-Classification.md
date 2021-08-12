@@ -10,8 +10,6 @@ Once data is in this format, no additional changes need to happen. However, ther
 
 For example, the default condition names in the MCP file are the integer condition marks from the nirsfile (e.g. 1, 2, etc.). If the user wishes to change these condition marks to condition names, they can use the function MCP_relabel_stimuli.
 
-_Example:_
-
 ```
 cond_names = {'baby','book','bottle','cat','dog','hand','shoe','spoon'};
 for old_mark = 1:length(cond_names)

@@ -15,5 +15,5 @@ to standard Princeton Baby Lab pipeline
   7. Perform block averaging on all channels (except bad channels)
 
 
-** Created by: **
+**Created by:**
 Benjamin Zinszer 05 oct 2018

@@ -40,7 +40,7 @@ MCP_data = MCP_resample_data(MCP_data,1,0);
 **Functions:**
 
 _Preprocessing:_
-* preproc_hmr
+* [preproc_hmr](https://github.com/TeamMCPA/Consortium-Analyses/wiki/preproc_hmr)
 * prep_nirsfiles_mcp
 * extract_Homer_file
 * [build_MCP](https://github.com/TeamMCPA/Consortium-Analyses/wiki/build_MCP)

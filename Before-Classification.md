@@ -48,6 +48,6 @@ _Preprocessing:_
 
 
 _Organizing the MCP data:_
-* MCP_delete_stimuli
-* MCP_relabel_stimuli
-* MCP_resample_data
+* [MCP_delete_stimuli](https://github.com/TeamMCPA/Consortium-Analyses/wiki/MCP_delete_stimuli)
+* [MCP_relabel_stimuli](https://github.com/TeamMCPA/Consortium-Analyses/wiki/MCP_relabel_stimuli)
+* [MCP_resample_data](https://github.com/TeamMCPA/Consortium-Analyses/wiki/MCP_resample_data)

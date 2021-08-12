@@ -4,7 +4,7 @@ check that the model matrix is in fact already in representational (dis)similari
 if not, abstract it into representational (dis)similarity space using the
 same metrics as for the held out subject's data
 
-** Input**
+**Input**
 
 * semantic_model: model used in comparison
 * semantic_model_labels: labels for model used in comparison

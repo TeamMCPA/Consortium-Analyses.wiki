@@ -45,6 +45,8 @@ If opts.verbose is set to true (default is false), Fisher-adjusted
 (hyperbolic arctangent) correlation matrices are displayed for all
 subjects, sessions, etc.
 
+default parameters can be found in [validate_classification_options_input](https://github.com/TeamMCPA/Consortium-Analyses/wiki/validate_classification_options_input)
+
 **Method**
 
 For test and training data separate, data is first abstracted into (dis)similarity space inside of each session, resulting in a CxC (dis)similarity matrix for each subject and each session (C = # conditions). Then, (dis)similarity matrices are averaged within subjects, then across subjects. If using similarity space, data is then standardized using the hyperbolic arctangent. 

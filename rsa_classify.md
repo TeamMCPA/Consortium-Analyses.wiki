@@ -55,7 +55,7 @@ Pdist based functions cannot handle missing data. Therefore, when creating (dis)
 
 **Dependent on the following functions:**
 
-*create_similarity_matrix
-*create_dissimilarity_matrix
-*[pairwise_rsa_test](https://github.com/TeamMCPA/Consortium-Analyses/wiki/pairwise_rsa_test)
+* create_similarity_matrix
+* create_dissimilarity_matrix
+* [pairwise_rsa_test](https://github.com/TeamMCPA/Consortium-Analyses/wiki/pairwise_rsa_test)
 

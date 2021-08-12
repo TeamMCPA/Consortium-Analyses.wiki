@@ -2,10 +2,10 @@ libsvm_classify uses the LIBSVM library to use support vector machines for class
 
 The LIBSVM library can be downloaded [here](https://www.csie.ntu.edu.tw/~cjlin/libsvm/)
 
-**Method**
 
 **Handling Missing Data**
 
+LIBSVM does not have default methods for handling missing data. Therefore, rows and columns with missing values will be deleted before classification. 
 
-**Examples**
+
 

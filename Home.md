@@ -7,6 +7,6 @@ Table of Contents:
 4. [Cross Validation Functions](https://github.com/TeamMCPA/Consortium-Analyses/wiki/Cross-Validation-Functions)
 5. [Classifiers](https://github.com/TeamMCPA/Consortium-Analyses/wiki/Classifiers)
 6. [Model Diagnostics](https://github.com/TeamMCPA/Consortium-Analyses/wiki/Model-Diagnostics)
-7. [Feature Selection] (https://github.com/TeamMCPA/Consortium-Analyses/wiki/Feature-Selection)
+7. [Feature-Selection] (https://github.com/TeamMCPA/Consortium-Analyses/wiki/Feature-Selection)
 
 Documentation to internal utility functions can be found by searching in the sidebar.

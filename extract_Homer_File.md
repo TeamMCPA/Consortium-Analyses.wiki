@@ -1,0 +1,1 @@
+This function recursively searches a struct to find and return the HomER-formatted data

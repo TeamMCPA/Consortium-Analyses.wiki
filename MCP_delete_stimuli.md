@@ -13,7 +13,7 @@ in the current workspace.
 * old_label_name: label to delete, can be integer or string
 * save_flag: write data out. will have '_r' at the end of the original files name.
 
-** Returns**
+**Returns**
 a new mcp file
 
 **Created By:**

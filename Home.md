@@ -7,7 +7,7 @@ Most analyses do not require additional downloads, except for the following:
 * To run libsvm_classify, you will need to install [LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvm/)
 
 
-Table of Contents:
+**Table of Contents:**
 1. [Before Classification](https://github.com/TeamMCPA/Consortium-Analyses/wiki/Before-Classification)
 2. [Co-registration](https://github.com/TeamMCPA/Consortium-Analyses/wiki/Coregistration)
 3. [Cross Validation Functions](https://github.com/TeamMCPA/Consortium-Analyses/wiki/Cross-Validation-Functions)

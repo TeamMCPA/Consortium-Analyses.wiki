@@ -50,8 +50,8 @@ _within subjects only parameters_
 * 'balance_classes': for k-fold, should we ensure classes are balanced across folds? Default: true
 
 _generalization specific parameters **Important to include!**_
-cond_key: aligns exemplars (e.g., baby1 & baby2) with their category labels (baby)
-test_marks: items to be tested. For example, if test_marks includes 'baby1' and 'cat1', then the training set will use 'baby2' and 'cat2'
+* cond_key: aligns exemplars (e.g., baby1 & baby2) with their category labels (baby)
+* test_marks: items to be tested. For example, if test_marks includes 'baby1' and 'cat1', then the training set will use 'baby2' and 'cat2'
 
 
 **Created by:** Anna Herbolzheimer and Ben Zinszer 2019

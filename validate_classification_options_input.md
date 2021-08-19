@@ -28,8 +28,10 @@ _all other classifiers_
 * opts.pairwise = false;
 
 knn_classify uses MATLAB's default values [here](https://www.mathworks.com/help//stats/fitcknn.html) unless otherwise specified.
-svm_classify uses MATLAB's default values [here](https://www.mathworks.com/help/stats/fitcsvm.html) unless other specified
-logit_classify uses MATLAB's default values [here](https://www.mathworks.com/help/stats/fitcecoc.html) unless other specified
+
+svm_classify uses MATLAB's default values [here](https://www.mathworks.com/help/stats/fitcsvm.html) unless otherwise specified.
+
+logit_classify uses MATLAB's default values [here](https://www.mathworks.com/help/stats/fitcecoc.html) unless otherwise specified.
 
 
 

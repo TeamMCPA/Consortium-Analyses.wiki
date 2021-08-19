@@ -6,7 +6,7 @@ Most analyses do not require additional downloads, except for the following:
 * For running preprocessing, you will need to install [Homer2](https://www.nitrc.org/projects/homer2)
 * To run libsvm_classify, you will need to install [LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvm/)
 
-See a demo of the toolbox in action [here](https://github.com/TeamMCPA/Consortium-Analyses/wiki/Full-Demo)
+**See a demo of the toolbox in action [here](https://github.com/TeamMCPA/Consortium-Analyses/wiki/Full-Demo)**
 
 
 **Table of Contents:**

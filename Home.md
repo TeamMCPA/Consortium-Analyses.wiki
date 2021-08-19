@@ -1,5 +1,12 @@
 Welcome to the Consortium-Analyses wiki!
 
+This toolbox should be compatible with MATLAB R2019a and above. 
+
+Most analyses do not require additional downloads, except for the following:
+* For running preprocessing, you will need to install [Homer2](https://www.nitrc.org/projects/homer2)
+* To run libsvm_classify, you will need to install [LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvm/)
+
+
 Table of Contents:
 1. [Before Classification](https://github.com/TeamMCPA/Consortium-Analyses/wiki/Before-Classification)
 2. [Co-registration](https://github.com/TeamMCPA/Consortium-Analyses/wiki/Coregistration)

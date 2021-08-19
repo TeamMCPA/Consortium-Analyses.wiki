@@ -34,7 +34,25 @@ results = nfold_classify_ParticipantLevel(...
     );
 ```
 
-The above code will run this analysis using the toolbox's default cross validation parameters (which can be found [here](https://github.com/TeamMCPA/Consortium-Analyses/wiki/parse_inputs) and default classifier parameters (which can be [found here](https://github.com/TeamMCPA/Consortium-Analyses/wiki/validate_classification_options_input)
+The above code will run this analysis using the toolbox's default cross validation parameters (which can be found [here](https://github.com/TeamMCPA/Consortium-Analyses/wiki/parse_inputs) and default classifier parameters (which can be [found here](https://github.com/TeamMCPA/Consortium-Analyses/wiki/validate_classification_options_input)).
+
+Let's say instead of running non-pairwise classification, we wanted to run pairwise classification. Let's also see if the euclidean distance is a better comparison metric than the default spearman correlation. We could create a classification options struct to do this:
+
+```
+% create a classification options struct with newly specified parameters.
+opts = struct;
+opts.pairwise = true;
+opts.metric = 'euclidean';
+
+% include those new parameters in the cross validation
+results = nfold_classify_ParticipantLevel(...
+    MCP_data,...                                                                  
+    'test_handle',@rsa_classify,...
+    'opts_struct', opts...            
+    );
+
+```
+
 
 **Full Analysis:**
 
@@ -57,6 +75,19 @@ end
 results = nfold_classify_ParticipantLevel(...
     MCP_data,...                                                                  
     'test_handle',@rsa_classify,...            
+    );
+
+
+% create a classification options struct with newly specified parameters.
+opts = struct;
+opts.pairwise = true;
+opts.metric = 'euclidean';
+
+% include those new parameters in the cross validation
+results = nfold_classify_ParticipantLevel(...
+    MCP_data,...                                                                  
+    'test_handle',@rsa_classify,...
+    'opts_struct', opts...            
     );
 
 

@@ -1,10 +1,5 @@
 Takes input into cross validation wrappers and creates a struct storing all parameters needed for classification
 
-%%Created by:** Anna Herbolzheimer and Ben Zinszer 2019
-
-updated by Anna Herbolzheimer summer 2020
-
-
 _general parameters_
 
 * MCP_struct: either an MCP-formatted struct or the path to a Matlab file
@@ -57,3 +52,8 @@ _within subjects only parameters_
 _generalization specific parameters **Important to include!**_
 cond_key: aligns exemplars (e.g., baby1 & baby2) with their category labels (baby)
 test_marks: items to be tested. For example, if test_marks includes 'baby1' and 'cat1', then the training set will use 'baby2' and 'cat2'
+
+
+**Created by:** Anna Herbolzheimer and Ben Zinszer 2019
+
+updated by Anna Herbolzheimer summer 2020

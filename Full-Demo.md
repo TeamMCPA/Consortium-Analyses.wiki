@@ -25,8 +25,16 @@ end
 
 If you navigate to MCP_file.Experiment.Conditions.name, the new conditions names should be visible in that array.
 
-Now we're ready for classification. 
+Now we're ready for classification. Let's run a leave-one-subject-out cross validation using representational similarity analysis to classify the data.
 
+```
+results = nfold_classify_ParticipantLevel(...
+    MCP_data,...                                                                  
+    'test_handle',@rsa_classify,...            
+    );
+```
+
+The above code will run this analysis using the toolbox's default cross validation parameters (which can be found [here](https://github.com/TeamMCPA/Consortium-Analyses/wiki/parse_inputs) and default classifier parameters (which can be [found here](https://github.com/TeamMCPA/Consortium-Analyses/wiki/validate_classification_options_input)
 
 **Full Analysis:**
 
@@ -46,7 +54,10 @@ for old_mark = 1:length(cond_names)
 end
 
 % begin classification
-
+results = nfold_classify_ParticipantLevel(...
+    MCP_data,...                                                                  
+    'test_handle',@rsa_classify,...            
+    );
 
 
 ```

@@ -28,7 +28,7 @@ results = nfold_classify_ParticipantLevel(...
 
 ```
 
-Each classifier has a set of default parameters, which can be found in their respective documentations. Changing these parameters is done manually, by initializing an options struct. 
+Each classifier has a set of default parameters, which can be found [here](https://github.com/TeamMCPA/Consortium-Analyses/wiki/validate_classification_options_input). Changing these parameters is done manually, by initializing an options struct. 
 
 ```
 

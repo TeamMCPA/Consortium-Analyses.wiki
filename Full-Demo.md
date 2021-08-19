@@ -1,7 +1,11 @@
 Before running classification, data will need to be stored in an mcp struct. Nirs files can be organized into this formation using build_MCP. This mcp struct can then be saved to your workspace for future analyses.
 
 ```
-MCP_file = build_MCP()
+MCP_file = build_MCP(...
+    nirs_files,...                                      % the filenames
+    subjects,...                                        % subject IDs
+    repmat({'shimadzu139'},length(subjects),1),...      % probe IDs
+    's');                                               % field for stims
 
 save('MCP_datafile.mcp', '-mat', 'MCP_file');
 ```

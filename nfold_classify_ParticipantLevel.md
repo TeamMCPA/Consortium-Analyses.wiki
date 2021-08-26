@@ -65,7 +65,7 @@ opts.metric = 'spearman';
 results = nfold_classify_ParticipantLevel(...
         MCP_data,...
         'baseline_window',[-5,0],...                % Baseline window to average and subtract from the time window
-        'time_window',[3,8],...                     % Time window to analyze (in sec)
+        'time_window',[5,8],...                     % Time window to analyze (in sec)
         'conditions',conds,...                      % Conditions to include (the named ones, not m1-m8)
         'summary_handle',@nanmean,...               % Which function to use to summarize data to features
         'test_handle',@rsa_classify,...             % Which classifier to call (also can have opts_struct)
@@ -76,7 +76,7 @@ results = nfold_classify_ParticipantLevel(...
 results = nfold_classify_ParticipantLevel(...
         MCP_data,...
         'baseline_window',[-5,0],...                % Baseline window to average and subtract from the time window
-        'time_window',[3,8],...                     % Time window to analyze (in sec)
+        'time_window',[2,7],...                     % Time window to analyze (in sec)
         'conditions',conds,...                      % Conditions to include (the named ones, not m1-m8)
         'summary_handle',@nanmean,...               % Which function to use to summarize data to features
         'test_handle',@rsa_classify,...             % Which classifier to call (also can have opts_struct)

@@ -37,17 +37,13 @@ This field collects the data of "Sampling_frequency", "Onsets_Matrix", and "Hb_d
 
 Examples:
 
-
-`build_MCP(...`
-
-`nirs_files,...                                      % the filenames`
-
-`subjects,...                                        % subject IDs`
-
-`repmat({'shimadzu139'},length(subjects),1),...      % probe IDs`
-
-`'s');                                               % field for stims`
-
+```
+MCP_data = build_MCP(...
+    nirs_files,...                                      % the filenames
+    subjects,...                                        % subject IDs
+    repmat({'shimadzu139'},length(subjects),1),...      % probe IDs
+    's');                                               % field for stims
+```
 
 
 

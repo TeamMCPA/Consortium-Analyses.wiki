@@ -1,10 +1,19 @@
-Before running a classifier, NIRS data must be preprocessed and organized into an MCP struct. 
+Before running a classifier, NIRS data must be preprocessed and organized into an MCP struct. This can be done using the function [build_MCP](https://github.com/TeamMCPA/Consortium-Analyses/wiki/build_MCP)
 
 MCP structs contain the following fields:
 
-* Subject: This field collects some information about the subject, and the path of the nirs file. It contains two subfield: "Subject_ID" (From the commandline) "Directory" (From the nirsfile)
-* Experiment: This field collects the data of "Runs", "Probe", and "Conditions". Each of the subfield contains fields. "Runs": Run_ID, (From the commandline) Index, (From the commandline) Source_files. (From the nirs file) "Probe_arrays": Array_ID, (From the commandline) Channels_in_Array, (From the nirsfile) Geometry. (From the nirsfile, not collected right now) "Conditions": Name, (From the commandline) Condition_mark. (From the nirsfile)
-* fNIRS_Data: This field collects the data of "Sampling_frequency", "Onsets_Matrix", and "Hb_data". "Hb_data" contains subfields. "Sampling_frequency" Mean sampling frequency from the t vector "Onsets_Matrix" (From the nirsfile) "Hb_data": Oxygenated, (From the nirsfile) Deoxygenated, (From the nirsfile) Toal. (From the nirsfile)
+* Subject: This field collects some information about the subject, and the path of the nirs file. It contains two subfields: 
+  * "Subject_ID" (From the commandline) 
+  * "Directory" (From the nirsfile)
+* Experiment: This field collects the data of "Runs", "Probe", and "Conditions". Each of the subfield contains fields. 
+  * "Runs": Run_ID, (From the commandline) Index, (From the commandline) Source_files. (From the nirs file) 
+  * "Probe_arrays": Array_ID, (From the commandline) Channels_in_Array, (From the nirsfile) Geometry. (From the nirsfile, not collected right now) 
+  * "Conditions": Name, (From the commandline) Condition_mark. (From the nirsfile)
+* fNIRS_Data: This field collects the data of "Sampling_frequency", "Onsets_Matrix", and "Hb_data". 
+  * "Hb_data" contains subfields. 
+  * "Sampling_frequency" Mean sampling frequency from the t vector 
+  * "Onsets_Matrix" (From the nirsfile) 
+  * "Hb_data": Oxygenated, (From the nirsfile) Deoxygenated, (From the nirsfile) Total. (From the nirsfile)
 
 Once data is in this format, no additional changes need to happen. However, there are times where the user might want to make changes to the organization of this file. 
 

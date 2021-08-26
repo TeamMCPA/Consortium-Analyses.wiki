@@ -25,7 +25,7 @@ types and can be found in recommend_dimensions
 classifier. Default values are based on the classifier types and can be found 
 in recommend_dimensions
 * hemoglobin: what type of hemoglobin species to use. Options: 'Oxy',
-'Deoxy', 'Total', or any combination of those, enetered as 'Oxy+Deoxy'.
+'Deoxy', 'Total', or any combination of those, entered as 'Oxy+Deoxy'.
 Default: 'Oxy'.
 * suppress_warnings: choose not to view warnings about how data is
 transformed (warnings only appear if relying on default values).

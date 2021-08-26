@@ -1,4 +1,4 @@
-preproc_hmr  Use Homer2 functions to preprocess .nirs data file according
+Use Homer2 functions to preprocess .nirs data file according
 to standard Princeton Baby Lab pipeline
 
   NEW_FILENAME = PREPROC_HMR( FILENAME, PARAMS_FILE ) applies the 
